@@ -1,0 +1,549 @@
+{:verses
+ {1
+  [["Οὐ" "cha"]
+   ["θέλω" "ngifuna"]
+   ["γὰρ" "ngokuba"]
+   ["ὑμᾶς" "nin"]
+   ["ἀγνοεῖν," "ukungazi"]
+   ["ἀδελφοί," "bafowethu"]
+   ["ὅτι" "ukuthi"]
+   ["οἱ" "[art.]"]
+   ["πατέρες" "oyihlo"]
+   ["ἡμῶν" "ithu"]
+   ["πάντες" "bonke"]
+   ["ὑπὸ" "ngaphansi"]
+   ["τὴν" "[art.]"]
+   ["νεφέλην" "ifu"]
+   ["ἦσαν" "babephila"]
+   ["καὶ" "futhi"]
+   ["πάντες" "bonke"]
+   ["διὰ" "ngqa"]
+   ["τῆς" "[art.]"]
+   ["θαλάσσης" "olwandle"]
+   ["διῆλθον," "adlule"]],
+  2
+  [["καὶ" "futhi"]
+   ["πάντες" "bonke"]
+   ["εἰς" "ku"]
+   ["τὸν" "[art.]"]
+   ["Μωϋσῆν" "uMose"]
+   ["ἐβαπτίσθησαν" "babhaptizwe"]
+   ["ἐν" "e"]
+   ["τῇ" "[art.]"]
+   ["νεφέλῃ" "ifini"]
+   ["καὶ" "futhi"]
+   ["ἐν" "e"]
+   ["τῇ" "[art.]"]
+   ["θαλάσσῃ," "olwandle"]],
+  3
+  [["καὶ" "futhi"]
+   ["πάντες" "bonke"]
+   ["τὸ" "[art.]"]
+   ["αὐτὸ" "okufanayo"]
+   ["πνευματικὸν" "okomoya"]
+   ["βρῶμα" "ukudla"]
+   ["ἔφαγον," "badle"]],
+  4
+  [["καὶ" "futhi"]
+   ["πάντες" "bonke"]
+   ["τὸ" "[art.]"]
+   ["αὐτὸ" "okufanayo"]
+   ["πνευματικὸν" "okomoya"]
+   ["ἔπιον" "banatha"]
+   ["πόμα·" "iphuzo"]
+   ["ἔπινον" "bethuna"]
+   ["γὰρ" "ngokuba"]
+   ["ἐκ" "kusuka"]
+   ["πνευματικῆς" "yomoya"]
+   ["ἀκολουθούσης" "eyalandelayo"]
+   ["πέτρας," "dwalwa"]
+   ["ἡ" "[art.]"]
+   ["πέτρα" "idwala"]
+   ["δὲ" "kepha"]
+   ["ἦν" "yayiyi"]
+   ["ὁ" "[art.]"]
+   ["Χριστός." "uKristu"]],
+  5
+  [["ἀλλ'" "kepha"]
+   ["οὐκ" "cha"]
+   ["ἐν" "ku"]
+   ["τοῖς" "[art.]"]
+   ["πλείοσιν" "ninginingi"]
+   ["αὐτῶν" "babo"]
+   ["εὐδόκησεν" "wajabula"]
+   ["ὁ" "[art.]"]
+   ["θεός," "uNkulunkulu"]
+   ["κατεστρώθησαν" "balahlwa phansi"]
+   ["γὰρ" "ngokuba"]
+   ["ἐν" "e"]
+   ["τῇ" "[art.]"]
+   ["ἐρήμῳ." "enaswini"]],
+  6
+  [["ταῦτα" "lezi"]
+   ["δὲ" "kepha"]
+   ["τύποι" "izibonelo"]
+   ["ἡμῶν" "ithu"]
+   ["ἐγενήθησαν," "aziba"]
+   ["εἰς" "ukuze"]
+   ["τὸ" "[art.]"]
+   ["μὴ" "ungabi"]
+   ["εἶναι" "ukuba"]
+   ["ἡμᾶς" "thina"]
+   ["ἐπιθυμητὰς" "abafisi"]
+   ["κακῶν," "okubi"]
+   ["καθὼς" "njengoba"]
+   ["κἀκεῖνοι" "nalabo"]
+   ["ἐπεθύμησαν." "bafisa"]],
+  7
+  [["μηδὲ" "ningabi"]
+   ["εἰδωλολάτραι" "abakhonzi bezithombe"]
+   ["γίνεσθε," "yini"]
+   ["καθώς" "njengoba"]
+   ["τινες" "abanye"]
+   ["αὐτῶν·" "babo"]
+   ["ὥσπερ" "njengokweqiniso"]
+   ["γέγραπται," "kubhaliwe"]
+   ["ἐκάθισεν" "wahlala phansi"]
+   ["ὁ" "[art.]"]
+   ["λαὸς" "isizwe"]
+   ["φαγεῖν" "ukudla"]
+   ["καὶ" "futhi"]
+   ["πεῖν," "ukunatha"]
+   ["καὶ" "futhi"]
+   ["ἀνέστησαν" "basukuma"]
+   ["παίζειν." "ukudlala"]],
+  8
+  [["μηδὲ" "ningabi"]
+   ["πορνεύωμεν," "sizeni zonza"]
+   ["καθώς" "njengoba"]
+   ["τινες" "abanye"]
+   ["αὐτῶν" "babo"]
+   ["ἐπόρνευσαν," "bazonza"]
+   ["καὶ" "futhi"]
+   ["ἔπεσαν" "bawa"]
+   ["μιᾷ" "yodwa"]
+   ["ἡμέρᾳ" "usuku"]
+   ["εἴκοσιτρεῖς" "amatshumi amabili naningi"]
+   ["χιλιάδες." "ezinkulungwane"]],
+  9
+  [["μηδὲ" "ningabi"]
+   ["ἐκπειράζωμεν" "sihlolweni"]
+   ["τὸν" "[art.]"]
+   ["κύριον," "iNkosi"]
+   ["καθώς" "njengoba"]
+   ["τινες" "abanye"]
+   ["αὐτῶν" "babo"]
+   ["ἐξεπείρασαν," "bayihlole"]
+   ["καὶ" "futhi"]
+   ["ὑπὸ" "yizinambuzane"]
+   ["τῶν" "[art.]"]
+   ["ὄφεων" "ezinyoka"]
+   ["ἀπώλλυντο." "babefela"]],
+  10
+  [["μηδὲ" "ningabi"]
+   ["γογγύζετε," "nikhaliphazeni"]
+   ["καθάπερ" "njengokweqiniso"]
+   ["τινὲς" "abanye"]
+   ["αὐτῶν" "babo"]
+   ["ἐγόγγυσαν," "bakhalephaza"]
+   ["καὶ" "futhi"]
+   ["ἀπώλοντο" "bafa"]
+   ["ὑπὸ" "yiso"]
+   ["τοῦ" "[art.]"]
+   ["ὀλοθρευτοῦ." "umshwalense"]],
+  11
+  [["ταῦτα" "lezi zinto"]
+   ["δὲ" "ke"]
+   ["τυπικῶς" "njengesibonelo"]
+   ["συνέβαινεν" "zenzeka"]
+   ["ἐκείνοις," "kulabo"]
+   ["ἐγράφη" "zabhalwa"]
+   ["δὲ" "ke"]
+   ["πρὸς" "ku"]
+   ["νουθεσίαν" "isexwayiso"]
+   ["ἡμῶν," "ithu"]
+   ["εἰς" "ukuze"]
+   ["οὓς" "thina"]
+   ["τὰ" "[art.]"]
+   ["τέλη" "izinguquko"]
+   ["τῶν" "[art.]"]
+   ["αἰώνων" "amaphakade"]
+   ["κατήντηκεν." "sifinyelele kuzo"]],
+  12
+  [["ὥστε" "ngakho-ke"]
+   ["ὁ" "[art.]"]
+   ["δοκῶν" "ocabangayo"]
+   ["ἑστάναι" "ukuma"]
+   ["βλεπέτω" "abuke"]
+   ["μὴ" "kungabi"]
+   ["πέσῃ." "angawa"]],
+  13
+  [["πειρασμὸς" "isilingo"]
+   ["ὑμᾶς" "nina"]
+   ["οὐκ" "cha"]
+   ["εἴληφεν" "sinithathele"]
+   ["εἰ" "uma"]
+   ["μὴ" "kungabi"]
+   ["ἀνθρώπινος·" "komuntu"]
+   ["πιστὸς" "othembekile"]
+   ["δὲ" "ke"]
+   ["ὁ" "[art.]"]
+   ["θεός," "uNkulunkulu"]
+   ["ὃς" "ongaqedi"]
+   ["οὐκ" "cha"]
+   ["ἐάσει" "ukunikela"]
+   ["ὑμᾶς" "nina"]
+   ["πειρασθῆναι" "ukulingwa"]
+   ["ὑπὲρ" "ngaphezu"]
+   ["ὃ" "lokho"]
+   ["δύνασθε," "nikwazi"]
+   ["ἀλλὰ" "kepha"]
+   ["ποιήσει" "uzokwenza"]
+   ["σὺν" "kanye"]
+   ["τῷ" "[art.]"]
+   ["πειρασμῷ" "isilingweni"]
+   ["καὶ" "futhi"]
+   ["τὴν" "[art.]"]
+   ["ἔκβασιν" "indlela yokuphuma"]
+   ["τοῦ" "[art.]"]
+   ["δύνασθαι" "ukwazi"]
+   ["ὑπενεγκεῖν." "ukubekezela"]],
+  14
+  [["Διόπερ," "ngakho-ke"]
+   ["ἀγαπητοί" "abathandwayo"]
+   ["μου," "bami"]
+   ["φεύγετε" "balekani"]
+   ["ἀπὸ" "kude"]
+   ["τῆς" "[art.]"]
+   ["εἰδωλολατρείας." "ukukhonza izithombe"]],
+  15
+  [["ὡς" "njengoba"]
+   ["φρονίμοις" "abahlakaniphileyo"]
+   ["λέγω·" "ngikhuluma"]
+   ["κρίνατε" "Niphathise"]
+   ["ὑμεῖς" "nina"]
+   ["ὅ" "lokho"]
+   ["φημι." "ngisho"]],
+  16
+  [["τὸ" "[art.]"]
+   ["ποτήριον" "inkomishi"]
+   ["τῆς" "[art.]"]
+   ["εὐλογίας" "sibusiso"]
+   ["ὃ" "engasiyibusisa"]
+   ["εὐλογοῦμεν," "siyabusisa"]
+   ["οὐχὶ" "cha"]
+   ["κοινωνία" "ubudlelwane"]
+   ["τοῦ" "[art.]"]
+   ["αἵματος" "iggazi"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ" "ukaKristu"]
+   ["ἐστιν;" "yilo"]
+   ["τὸν" "[art.]"]
+   ["ἄρτον" "isinkwa"]
+   ["ὃν" "esiyiphuka"]
+   ["κλῶμεν," "siyiphuka"]
+   ["οὐχὶ" "cha"]
+   ["κοινωνία" "ubudlelwane"]
+   ["τοῦ" "[art.]"]
+   ["σώματος" "umzimba"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ" "ukaKristu"]
+   ["ἐστιν;" "yilo"]],
+  17
+  [["ὅτι" "ngoba"]
+   ["εἷς" "inye"]
+   ["ἄρτος," "inkwa"]
+   ["ἓν" "elilodwa"]
+   ["σῶμα" "umzimba"]
+   ["οἱ" "[art.]"]
+   ["πολλοί" "abaningi"]
+   ["ἐσμεν·" "silo"]
+   ["οἱ" "[art.]"]
+   ["γὰρ" "ngoba"]
+   ["πάντες" "bonke"]
+   ["ἐκ" "kwa"]
+   ["τοῦ" "[art.]"]
+   ["ἑνὸς" "elilodwa"]
+   ["ἄρτου" "inkwa"]
+   ["μετέχομεν." "sabelana"]],
+  18
+  [["βλέπετε" "Bhekani"]
+   ["τὸν" "[art.]"]
+   ["Ἰσραὴλ" "uSirayeli"]
+   ["κατὰ" "ngezinhlangothi"]
+   ["σάρκα·" "enyameni"]
+   ["οὐχ" "cha"]
+   ["οἱ" "[art.]"]
+   ["ἐσθίοντες" "edlayo"]
+   ["τὰς" "[art.]"]
+   ["θυσίας" "izinkonzo"]
+   ["κοινωνοὶ" "ngabambisana"]
+   ["τοῦ" "[art.]"]
+   ["θυσιαστηρίου" "altare"]
+   ["εἰσίν;" "ngabo"]],
+  19
+  [["τί" "Yini"]
+   ["οὖν" "ngakho-ke"]
+   ["φημί;" "ngisho"]
+   ["ὅτι" "ukuthi"]
+   ["εἰδωλόθυτόν" "inhlanzi esetshenziselwa izithombe"]
+   ["τί" "okuthile"]
+   ["ἐστιν;" "yilo"]
+   ["ἢ" "noma"]
+   ["ὅτι" "ukuthi"]
+   ["εἴδωλόν" "isithombe"]
+   ["τί" "okuthile"]
+   ["ἐστιν;" "yilo"]],
+  20
+  [["ἀλλ'" "kepha"]
+   ["ὅτι" "ukuthi"]
+   ["ἃ" "okho"]
+   ["θύουσιν," "bahnikela izinkonzo"]
+   ["δαιμονίοις" "ezidemonini"]
+   ["καὶ" "futhi"]
+   ["οὐ" "cha"]
+   ["θεῷ" "kuNkulunkulu"]
+   ["θύουσιν," "abanikeli izinkonzo"]
+   ["οὐ" "cha"]
+   ["θέλω" "ngifuna"]
+   ["δὲ" "kepha"]
+   ["ὑμᾶς" "nin"]
+   ["κοινωνοὺς" "abahlanganyeli"]
+   ["τῶν" "[art.]"]
+   ["δαιμονίων" "ezidemoni"]
+   ["γίνεσθαι." "ukuba nina"]],
+  21
+  [["οὐ" "cha"]
+   ["δύνασθε" "ningakwazi"]
+   ["ποτήριον" "ikomishi"]
+   ["κυρίου" "leNkosi"]
+   ["πίνειν" "ukunatha"]
+   ["καὶ" "futhi"]
+   ["ποτήριον" "ikomishi"]
+   ["δαιμονίων·" "lezidemoni"]
+   ["οὐ" "cha"]
+   ["δύνασθε" "ningakwazi"]
+   ["τραπέζης" "itafula"]
+   ["κυρίου" "leNkosi"]
+   ["μετέχειν" "ukubamba iqhaza"]
+   ["καὶ" "futhi"]
+   ["τραπέζης" "itafula"]
+   ["δαιμονίων." "lezidemoni"]],
+  22
+  [["ἢ" "noma"]
+   ["παραζηλοῦμεν" "sibukhuseli"]
+   ["τὸν" "[art.]"]
+   ["κύριον;" "iNkosi"]
+   ["μὴ" "cha"]
+   ["ἰσχυρότεροι" "abesibala"]
+   ["αὐτοῦ" "kuneso"]
+   ["ἐσμεν;" "thina"]],
+  23
+  [["Πάντα" "Konke"]
+   ["ἔξεστιν," "kovumelekile"]
+   ["ἀλλ'" "kepha"]
+   ["οὐ" "cha"]
+   ["πάντα" "konke"]
+   ["συμφέρει." "akusizeli"]
+   ["πάντα" "konke"]
+   ["ἔξεστιν," "kovumelekile"]
+   ["ἀλλ'" "kepha"]
+   ["οὐ" "cha"]
+   ["πάντα" "konke"]
+   ["οἰκοδομεῖ." "akwakhela"]],
+  24
+  [["μηδεὶς" "Muntu"]
+   ["τὸ" "[art.]"]
+   ["ἑαυτοῦ" "kwakhe"]
+   ["ζητείτω" "alingafuni"]
+   ["ἀλλὰ" "kepha"]
+   ["τὸ" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["ἑτέρου." "omunye"]],
+  25
+  [["πᾶν" "Konke"]
+   ["τὸ" "[art.]"]
+   ["ἐν" "ezingaphakathi"]
+   ["μακέλλῳ" "emasitsheni"]
+   ["πωλούμενον" "ethengiswayo"]
+   ["ἐσθίετε" "lidlani"]
+   ["μηδὲν" "lutho"]
+   ["ἀνακρίνοντες" "nihlola"]
+   ["διὰ" "ngenxa"]
+   ["τὴν" "[art.]"]
+   ["συνείδησιν," "umxhumanisi"]],
+  26
+  [["τοῦ" "[art.]"]
+   ["κυρίου" "iNkosi"]
+   ["γὰρ" "ngokuba"]
+   ["ἡ" "[art.]"]
+   ["γῆ" "umhlaba"]
+   ["καὶ" "ne"]
+   ["τὸ" "[art.]"]
+   ["πλήρωμα" "ugcwaliso"]
+   ["αὐτῆς." "wawo"]],
+  27
+  [["εἴ" "Uma"]
+   ["τις" "umuntu"]
+   ["καλεῖ" "ebizela"]
+   ["ὑμᾶς" "nina"]
+   ["τῶν" "abangakholwayo"]
+   ["ἀπίστων" "futhi"]
+   ["καὶ" "ninethanda"]
+   ["θέλετε" "ukuhamba"]
+   ["πορεύεσθαι," "konke"]
+   ["πᾶν" "[i-athikili]"]
+   ["τὸ" "okubekiwe"]
+   ["παρατιθέμενον" "phambi kwenu"]
+   ["ὑμῖν" "nina"]
+   ["ἐσθίετε" "lidlani"]
+   ["μηδὲν" "lutho"]
+   ["ἀνακρίνοντες" "nihlola"]
+   ["διὰ" "njenxa"]
+   ["τὴν" "[art.]"]
+   ["συνείδησιν." "umxhumanisi"]],
+  28
+  [["ἐὰν" "Uma"]
+   ["δέ" "ke"]
+   ["τις" "umuntu"]
+   ["ὑμῖν" "kunina"]
+   ["εἴπῃ," "esho"]
+   ["τοῦτο" "lokhu"]
+   ["ἱερόθυτόν" "umhlatshelo"]
+   ["ἐστιν," "yilo"]
+   ["μὴ" "ungadli"]
+   ["ἐσθίετε" "nina"]
+   ["δι'" "ngenxa"]
+   ["ἐκεῖνον" "lowo"]
+   ["τὸν" "[art.]"]
+   ["μηνύσαντα" "ozwakalisa"]
+   ["καὶ" "ne"]
+   ["τὴν" "[art.]"]
+   ["συνείδησιν" "umxhumanisi"]],
+  29
+  [["συνείδησιν" "umxhumanisi"]
+   ["δὲ" "ke"]
+   ["λέγω" "ngisho"]
+   ["οὐχὶ" "yini"]
+   ["τὴν" "[art.]"]
+   ["ἑαυτοῦ" "wami"]
+   ["ἀλλὰ" "kepha"]
+   ["τὴν" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["ἑτέρου." "omunye"]
+   ["ἱνατί" "kungani"]
+   ["γὰρ" "ngokuba"]
+   ["ἡ" "inkululeko"]
+   ["ἐλευθερία" "yami"]
+   ["μου" "yami"]
+   ["κρίνεται" "iyahlukaniswa"]
+   ["ὑπὸ" "njugulu"]
+   ["ἄλλης" "omunye"]
+   ["συνειδήσεως;" "omxhumanisi"]],
+  30
+  [["εἰ" "Uma"]
+   ["ἐγὼ" "mina"]
+   ["χάριτι" "ngomusa"]
+   ["μετέχω," "ngibamba iqhaza"]
+   ["τί" "kungani"]
+   ["βλασφημοῦμαι" "ngihlekwa"]
+   ["ὑπὲρ" "ngalokho"]
+   ["οὗ" "engikubambayo iqhaza"]
+   ["ἐγὼ" "mina"]
+   ["εὐχαριστῶ;" "ngibonga"]],
+  31
+  [["εἴτε" "noma"]
+   ["οὖν" "ngakho"]
+   ["ἐσθίετε" "niyadla"]
+   ["εἴτε" "noma"]
+   ["πίνετε" "niyaphuza"]
+   ["εἴτε" "noma"]
+   ["τι" "okuthile"]
+   ["ποιεῖτε," "niyakwenzа"]
+   ["πάντα" "konke"]
+   ["εἰς" "ku"]
+   ["δόξαν" "inkazimulo"]
+   ["θεοῦ" "uNkulunkulu"]
+   ["ποιεῖτε." "yenzani"]],
+  32
+  [["ἀπρόσκοποι" "angenabo isono"]
+   ["καὶ" "futhi"]
+   ["Ἰουδαίοις" "amaJuda"]
+   ["γίνεσθε" "ibani"]
+   ["καὶ" "futhi"]
+   ["Ἕλλησιν" "amaGreki"]
+   ["καὶ" "futhi"]
+   ["τῇ" "[art.]"]
+   ["ἐκκλησίᾳ" "ibandla"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ," "uNkulunkulu"]],
+  33
+  [["καθὼς" "njengoba"]
+   ["κἀγὼ" "nami"]
+   ["πάντα" "konke"]
+   ["πᾶσιν" "bonke"]
+   ["ἀρέσκω," "ngiyathanda ukwenzela"]
+   ["μὴ" "ungabi"]
+   ["ζητῶν" "ngifuna"]
+   ["τὸ" "[art.]"]
+   ["ἐμαυτοῦ" "ami"]
+   ["σύμφορον" "okungisizayo"]
+   ["ἀλλὰ" "kodwa"]
+   ["τὸ" "[art.]"]
+   ["τῶν" "[art.]"]
+   ["πολλῶν," "abaningi"]
+   ["ἵνα" "ukuze"]
+   ["σωθῶσιν." "basindiswe"]]},
+ :book :1-corinthians,
+ :state :generated,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :lang :zu,
+ :chapter 10,
+ :sweep
+ [{:step :article-mark,
+   :at "2026-10-13T15:54:44.407613557Z",
+   :mark "[art.]",
+   :folded 34}],
+ :receipts
+ {7 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  27 "2026-10-10T18:48:31.672440508Z",
+  1 "2026-10-10T18:48:31.672440508Z",
+  24 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  31 "2026-10-10T18:48:31.672440508Z",
+  32 "2026-10-10T18:48:31.672440508Z",
+  33 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  29 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  28 "2026-10-10T18:48:31.672440508Z",
+  25 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  26 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  30 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z"},
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :model "glm-5.3"}

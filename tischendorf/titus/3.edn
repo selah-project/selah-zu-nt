@@ -1,0 +1,265 @@
+{:lang :zu,
+ :book :titus,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "71f466ebf4894531544dc2cda402a03734c707da89e7031764ca227aa24c1c65"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ὑπομίμνῃσκε" "Khumbuza"]
+   ["αὐτοὺς" "bona"]
+   ["ἀρχαῖς" "ababusayo"]
+   ["ἐξουσίαις" "abaphethe igunya"]
+   ["ὑποτάσσεσθαι," "ukuzithoba"]
+   ["πειθαρχεῖν," "ukulalela obuze"]
+   ["πρὸς" "ku"]
+   ["πᾶν" "yonke"]
+   ["ἔργον" "imisebenzi"]
+   ["ἀγαθὸν" "emihle"]
+   ["ἑτοίμους" "abalungile"]
+   ["εἶναι," "ukuba"]],
+  2
+  [["μηδένα" "nobody"]
+   ["βλασφημεῖν," "ukhononda"]
+   ["ἀμάχους" "abangenaphambili"]
+   ["εἶναι," "ukuba"]
+   ["ἐπιεικεῖς," "abesizotha"]
+   ["πᾶσαν" "yonke"]
+   ["ἐνδεικνυμένους" "ukubonisa"]
+   ["πραΰτητα" "ithende"]
+   ["πρὸς" "ku"]
+   ["πάντας" "bonke"]
+   ["ἀνθρώπους." "abantu"]],
+  3
+  [["ἦμεν" "besithi"]
+   ["γάρ" "ngoba"]
+   ["ποτε" "ngesikhathi"]
+   ["καὶ" "futhi"]
+   ["ἡμεῖς" "thina"]
+   ["ἀνόητοι," "abangenahlakanipho"]
+   ["ἀπειθεῖς," "abangalaleli"]
+   ["πλανώμενοι," "sikhohlakaliswa"]
+   ["δουλεύοντες" "sikhonza"]
+   ["ἐπιθυμίαις" "izinkanuko"]
+   ["καὶ" "namazwana"]
+   ["ἡδοναῖς" "ezokusizwa"]
+   ["ποικίλαις," "ezehlukene"]
+   ["ἐν" "ngokwe"]
+   ["κακίᾳ" "ubuhlelungezinyawo"]
+   ["καὶ" "no"]
+   ["φθόνῳ" "umsa"]
+   ["διάγοντες," "siphila"]
+   ["στυγητοί," "abayizitha"]
+   ["μισοῦντες" "sizonda"]
+   ["ἀλλήλους." "kodwa enye inkathi ngokwesibonelo thina sazondana"]],
+  4
+  [["ὅτε" "Lapho"]
+   ["δὲ" "ke"]
+   ["ἡ" "ubuhle"]
+   ["χρηστότης" "kanye"]
+   ["καὶ" "loku"]
+   ["ἡ" "thando"]
+   ["φιλανθρωπία" "lwabantu"]
+   ["ἐπεφάνη" "lwafika"]
+   ["τοῦ" "ka"]
+   ["σωτῆρος" "uMsindisi"]
+   ["ἡμῶν" "wethu"]
+   ["θεοῦ," "uNkulunkulu"]],
+  5
+  [["οὐκ" "hayi"]
+   ["ἐξ" "okwaziwa"]
+   ["ἔργων" "imisebenzi"]
+   ["τῶν" "yemisebenzi"]
+   ["ἐν" "ngokwe"]
+   ["δικαιοσύνῃ" "okulungileyo"]
+   ["ἃ" "leyo"]
+   ["ἐποιήσαμεν" "esayenza"]
+   ["ἡμεῖς" "thina"]
+   ["ἀλλὰ" "kodwa"]
+   ["κατὰ" "ngokwe"]
+   ["τὸ" "isabelo"]
+   ["αὐτοῦ" "wake"]
+   ["ἔλεος" "umusa"]
+   ["ἔσωσεν" "wasigcina"]
+   ["ἡμᾶς" "thina"]
+   ["διὰ" "ngeziwa"]
+   ["λουτροῦ" "ngeziwa lokugezwa"]
+   ["παλινγενεσίας" "kwesibonso sokuzalwa"]
+   ["καὶ" "futhi"]
+   ["ἀνακαινώσεως" "kokubuyekwa"]
+   ["πνεύματος" "uMoya"]
+   ["ἁγίου," "ongcwele"]],
+  6
+  [["οὗ" "o"]
+   ["ἐξέχεεν" "wathela"]
+   ["ἐφ'" "phezu"]
+   ["ἡμᾶς" "thina"]
+   ["πλουσίως" "ngokwedluthuleli"]
+   ["διὰ" "ngeziwa"]
+   ["Ἰησοῦ" "ukaJesu"]
+   ["Χριστοῦ" "uKristu"]
+   ["τοῦ" "ka"]
+   ["σωτῆρος" "uMsindisi"]
+   ["ἡμῶν," "wethu"]],
+  7
+  [["ἵνα" "ukuthi"]
+   ["δικαιωθέντες" "sizethwe"]
+   ["τῇ" "ngesipho"]
+   ["ἐκείνου" "sakhe"]
+   ["χάριτι" "sobuhle"]
+   ["κληρονόμοι" "izindlu"]
+   ["γενηθῶμεν" "sibe"]
+   ["κατ'" "ngokwe"]
+   ["ἐλπίδα" "ithemba"]
+   ["ζωῆς" "impilo"]
+   ["αἰωνίου." "ye phimpi"]],
+  8
+  [["πιστὸς" "Izwi eliqinisekileyo"]
+   ["ὁ" "leli"]
+   ["λόγος," "lizwi"]
+   ["καὶ" "futhi"]
+   ["περὶ" "mayelana"]
+   ["τούτων" "lezi"]
+   ["βούλομαί" "ngifuna"]
+   ["σε" "wena"]
+   ["διαβεβαιοῦσθαι," "ukugcizelela"]
+   ["ἵνα" "ukuthi"]
+   ["φροντίζωσιν" "bacinisise"]
+   ["καλῶν" "emihle"]
+   ["ἔργων" "imisebenzi"]
+   ["προΐστασθαι" "ukubhekana"]
+   ["οἱ" "abakholwayo"]
+   ["πεπιστευκότες" "abakholwayo"]
+   ["θεῷ." "kuNkulunkulu"]
+   ["ταῦτά" "lezi"]
+   ["ἐστιν" "zinto"]
+   ["καλὰ" "ezinhle"]
+   ["καὶ" "futhi"]
+   ["ὠφέλιμα" "ezinusizayo"]
+   ["τοῖς" "kubantu"]
+   ["ἀνθρώποις·" "kubantu"]],
+  9
+  [["μωρὰς" "ezingenalwazi"]
+   ["δὲ" "ke"]
+   ["ζητήσεις" "imibuzo"]
+   ["καὶ" "futhi"]
+   ["γενεαλογίας" "izizinda"]
+   ["καὶ" "futhi"]
+   ["ἔριν" "impi"]
+   ["καὶ" "futhi"]
+   ["μάχας" "impi"]
+   ["νομικὰς" "ezomthetho"]
+   ["περιΐστασο," "zidibanisa"]
+   ["εἰσὶν" "ziyizinto"]
+   ["γὰρ" "okwaziwa"]
+   ["ἀνωφελεῖς" "angenabusizo"]
+   ["καὶ" "futhi"]
+   ["μάταιοι." "ize"]],
+  10
+  [["αἱρετικὸν" "umuntu"]
+   ["ἄνθρωπον" "omahlukana"]
+   ["μετὰ" "emva"]
+   ["μίαν" "eyodwa"]
+   ["καὶ" "futhi"]
+   ["δευτέραν" "yesibili"]
+   ["νουθεσίαν" "isexwayiso"]
+   ["παραιτοῦ," "mwenye"]],
+  11
+  [["εἰδὼς" "wazi"]
+   ["ὅτι" "ukuthi"]
+   ["ἐξέστραπται" "ujabulisile ngendlela eyiphutha"]
+   ["ὁ" "[art.]"]
+   ["τοιοῦτος" "onjalo"]
+   ["καὶ" "futhi"]
+   ["ἁμαρτάνει," "yedwa"]
+   ["ὢν" "ese"]
+   ["αὐτοκατάκριτος." "ozigekhohlwa iyedwa"]],
+  12
+  [["Ὅταν" "Noma nini"]
+   ["πέμψω" "ngizothuma"]
+   ["Ἀρτεμᾶν" "u-Artemasi"]
+   ["πρὸς" "ku"]
+   ["σὲ" "wena"]
+   ["ἢ" "noma"]
+   ["Τυχικόν," "u-Tukiko"]
+   ["σπούδασον" "zamani"]
+   ["ἐλθεῖν" "ukuza"]
+   ["πρός" "ku"]
+   ["με" "mina"]
+   ["εἰς" "e"]
+   ["Νικόπολιν," "iNikopolisi"]
+   ["ἐκεῖ" "lapho"]
+   ["γὰρ" "ngokuba"]
+   ["κέκρικα" "nginqumile"]
+   ["παραχειμάσαι." "ukuchitha ubusika"]],
+  13
+  [["Ζηνᾶν" "u-Zenasi"]
+   ["τὸν" "[art.]"]
+   ["νομικὸν" "omfundisi womthetho"]
+   ["καὶ" "no"]
+   ["Ἀπολλῶν" "u-Apolosi"]
+   ["σπουδαίως" "ngokwesizotha"]
+   ["πρόπεμψον," "bahambele"]
+   ["ἵνα" "ukuze"]
+   ["μηδὲν" "lutho"]
+   ["αὐτοῖς" "kubona"]
+   ["λείπῃ." "kungabhalakali"]],
+  14
+  [["μανθανέτωσαν" "Bafunde"]
+   ["δὲ" "ke"]
+   ["καὶ" "futhi"]
+   ["οἱ" "[art.]"]
+   ["ἡμέτεροι" "ethu"]
+   ["καλῶν" "zemihle"]
+   ["ἔργων" "izenzo"]
+   ["προΐστασθαι" "ukuzibonakalisa"]
+   ["εἰς" "ku"]
+   ["τὰς" "[art.]"]
+   ["ἀναγκαίας" "ezidingekayo"]
+   ["χρείας," "izidingo"]
+   ["ἵνα" "ukuze"]
+   ["μὴ" "kungabi"]
+   ["ὦσιν" "babe"]
+   ["ἄκαρποι." "abangenamselo"]],
+  15
+  [["Ἀσπάζονταί" "Babulisa"]
+   ["σε" "wena"]
+   ["οἱ" "[art.]"]
+   ["μετ'" "no"]
+   ["ἐμοῦ" "mina"]
+   ["πάντες." "bonke"]
+   ["ἄσπασαι" "Babulisa"]
+   ["τοὺς" "[art.]"]
+   ["φιλοῦντας" "abasithandayo"]
+   ["ἡμᾶς" "thina"]
+   ["ἐν" "ng"]
+   ["πίστει." "ukholo"]
+   ["Ἡ" "[art.]"]
+   ["χάρις" "umusa"]
+   ["μετὰ" "no"]
+   ["πάντων" "bonke"]
+   ["ὑμῶν." "nina"]]}}
